@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+<title>Our Memories</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="letter gallery-box">
+
+<h2>📸 Our Memories</h2>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="Screenshot_2026-03-05-23-50-07-78_6012fa4d4ddec268fc5c7112cbb265e7.jpg" onclick="openViewer(this)">
+<p>ini pas pertama aku nembak kamuu</p>
+</div>
+
+<div class="photo">
+<img src="Screenshot_2026-03-05-23-50-39-84_6012fa4d4ddec268fc5c7112cbb265e7.jpg" onclick="openViewer(this)">
+<p>pap pertama dari kamu</p>
+</div>
+
+<div class="photo">
+<img src="Screenshot_2026-03-05-23-48-38-24_6012fa4d4ddec268fc5c7112cbb265e7.jpg" onclick="openViewer(this)">
+<p>chat pertama kamuu ke aku</p>
+</div>
+
+<div class="photo">
+<img src="IMG-20260219-WA0094.jpg" onclick="openViewer(this)">
+<p>Foto favorit aku</p>
+</div>
+
+</div>
+
+<a href="index.html" class="btn pink">← Back</a>
+
+</div>
+
+<!-- FULLSCREEN VIEWER -->
+
+<div id="viewer" class="viewer" onclick="closeViewer()">
+
+<img id="viewer-img">
+<p id="viewer-text"></p>
+
+</div>
+
+<script>
+
+function openViewer(img){
+
+document.getElementById("viewer").style.display="flex";
+
+document.getElementById("viewer-img").src = img.src;
+
+document.getElementById("viewer-text").innerText =
+img.nextElementSibling.innerText;
+
+}
+
+function closeViewer(){
+
+document.getElementById("viewer").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>
